@@ -1,0 +1,19 @@
+[project]
+name = "multimodal-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "easyocr>=1.7.2",
+    "fpdf2>=2.8.7",
+    "google-genai>=1.73.1",
+    "markdown>=3.10.2",
+    "pandas>=3.0.2",
+    "pillow>=12.2.0",
+    "plotly>=6.7.0",
+    "python-dotenv>=1.2.2",
+    "reportlab>=4.4.10",
+    "streamlit>=1.56.0",
+    "weasyprint>=68.1",
+]
